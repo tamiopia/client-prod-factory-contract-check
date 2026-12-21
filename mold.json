@@ -2,7 +2,7 @@
   "product_id": "prod-factory-contract-check",
   "client_name": "Larkspur Pantry",
   "signoff": "The Larkspur Pantry team",
-  "created_at": "2026-12-21T18:47:10.631Z",
+  "created_at": "2026-12-21T19:05:45.374Z",
   "learned": {
     "approval_limit_cents": 30000,
     "refund_window_days": 7,
@@ -30,7 +30,7 @@
     {
       "person": "roisin",
       "question": "How many days after delivery can a customer get a refund for a spoiled or missing item?",
-      "answer": "We want every customer sorted the same day. Ask me about anything specific."
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
     },
     {
       "person": "aoife",
@@ -44,13 +44,13 @@
     },
     {
       "person": "tomas",
-      "question": "When a customer reports a missing or spoiled item, what specific evidence (photo, description, order number) must be collected before compensation can be issued?",
+      "question": "What is the exact format and deadline (day and time) for the packing report that must be submitted to your office systems?",
       "answer": "About twenty office customers order every week."
     },
     {
       "person": "roisin",
       "question": "How many days after delivery can a customer get a refund for a change of mind?",
-      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
     },
     {
       "person": "aoife",
@@ -65,7 +65,7 @@
     {
       "person": "roisin",
       "question": "What percent of the box price is refunded for a missing meal?",
-      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
     },
     {
       "person": "aoife",
@@ -84,28 +84,28 @@
     },
     {
       "person": "aoife",
-      "question": "What is the maximum refund amount in euros that the box desk can approve without escalating to a manager for approval?",
+      "question": "What is the maximum refund amount in euros that can be processed automatically without manager approval?",
       "answer": "Refunds of €300.00 or more need my approval in #accounts before money moves."
     },
     {
       "person": "declan",
-      "question": "What is the exact cutoff time on which day before a scheduled delivery when meal swaps or box modifications can no longer be accepted by the kitchen?",
-      "answer": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      "question": "What evidence (photos, descriptions) must customers provide for missing or spoiled items before you authorise a replacement or compensation?",
+      "answer": "I'm not sure, ask me about something specific."
     },
     {
       "person": "roisin",
       "question": "What is the cutoff day and time for skip, pause, meal swap, or address change?",
-      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
     },
     {
       "person": "aoife",
-      "question": "Within how many business days must approved refunds be settled back to the customer's original payment method?",
+      "question": "How many days after delivery does a customer have to request a change-of-mind (no-fault) refund?",
       "answer": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
     },
     {
       "person": "roisin",
       "question": "How many weeks can a customer pause a subscription?",
-      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
     },
     {
       "person": "roisin",
@@ -120,16 +120,16 @@
     {
       "person": "roisin",
       "question": "How should safety, illness, or legal tickets be escalated?",
-      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
-    },
-    {
-      "person": "roisin",
-      "question": "What is the exact change-of-mind (no-fault) refund window in days from delivery date that customers can request a refund without providing a reason?",
       "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
     },
     {
       "person": "roisin",
-      "question": "What is the required sign-off text or closing phrase that must appear at the end of every customer reply?",
+      "question": "What is the exact cutoff time (day and hour) before a scheduled delivery when customers can no longer skip, pause, or cancel their box without penalty?",
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the standard sign-off line and tone you want agents to use when closing customer tickets?",
       "answer": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
     },
     {
