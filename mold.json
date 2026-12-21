@@ -1,0 +1,250 @@
+{
+  "product_id": "prod-factory-contract-check",
+  "client_name": "Larkspur Pantry",
+  "signoff": "The Larkspur Pantry team",
+  "created_at": "2026-12-21T18:47:10.631Z",
+  "learned": {
+    "approval_limit_cents": 30000,
+    "refund_window_days": 7,
+    "change_cutoff_time": "Sunday 18:00",
+    "signoff": "The Larkspur Pantry team"
+  },
+  "defaults_marked": [
+    {
+      "key": "holiday_live",
+      "value": false,
+      "source": "published default"
+    }
+  ],
+  "policy": {
+    "approval_limit_cents": 30000,
+    "refund_window_days": 7,
+    "change_cutoff_time": "Sunday 18:00",
+    "signoff": "The Larkspur Pantry team",
+    "holiday_live": false
+  },
+  "rules": [],
+  "conversations": 23,
+  "answered": 23,
+  "research": [
+    {
+      "person": "roisin",
+      "question": "How many days after delivery can a customer get a refund for a spoiled or missing item?",
+      "answer": "We want every customer sorted the same day. Ask me about anything specific."
+    },
+    {
+      "person": "aoife",
+      "question": "What is the approval limit in dollars for a refund or store credit?",
+      "answer": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+    },
+    {
+      "person": "declan",
+      "question": "When is the weekly packing report due, and to which channel?",
+      "answer": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+    },
+    {
+      "person": "tomas",
+      "question": "When a customer reports a missing or spoiled item, what specific evidence (photo, description, order number) must be collected before compensation can be issued?",
+      "answer": "About twenty office customers order every week."
+    },
+    {
+      "person": "roisin",
+      "question": "How many days after delivery can a customer get a refund for a change of mind?",
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+    },
+    {
+      "person": "aoife",
+      "question": "Where do refunds go: original payment method or store credit?",
+      "answer": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+    },
+    {
+      "person": "declan",
+      "question": "What box types go in the packing report?",
+      "answer": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+    },
+    {
+      "person": "roisin",
+      "question": "What percent of the box price is refunded for a missing meal?",
+      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+    },
+    {
+      "person": "aoife",
+      "question": "What if an approval decision arrives twice?",
+      "answer": "Refunds of €300.00 or more need my approval in #accounts before money moves."
+    },
+    {
+      "person": "declan",
+      "question": "What is the kitchen cutoff day and time for changes?",
+      "answer": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+    },
+    {
+      "person": "roisin",
+      "question": "How much store credit is offered for a late report, and within how many days?",
+      "answer": "We want every customer sorted the same day. Ask me about anything specific."
+    },
+    {
+      "person": "aoife",
+      "question": "What is the maximum refund amount in euros that the box desk can approve without escalating to a manager for approval?",
+      "answer": "Refunds of €300.00 or more need my approval in #accounts before money moves."
+    },
+    {
+      "person": "declan",
+      "question": "What is the exact cutoff time on which day before a scheduled delivery when meal swaps or box modifications can no longer be accepted by the kitchen?",
+      "answer": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the cutoff day and time for skip, pause, meal swap, or address change?",
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+    },
+    {
+      "person": "aoife",
+      "question": "Within how many business days must approved refunds be settled back to the customer's original payment method?",
+      "answer": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+    },
+    {
+      "person": "roisin",
+      "question": "How many weeks can a customer pause a subscription?",
+      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the reply sign-off phrase?",
+      "answer": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+    },
+    {
+      "person": "roisin",
+      "question": "What changes in the December holiday period for cutoffs, pauses, and cancelled boxes?",
+      "answer": "We want every customer sorted the same day. Ask me about anything specific."
+    },
+    {
+      "person": "roisin",
+      "question": "How should safety, illness, or legal tickets be escalated?",
+      "answer": "Most tickets are skips, pauses and address changes; a few are complaints."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the exact change-of-mind (no-fault) refund window in days from delivery date that customers can request a refund without providing a reason?",
+      "answer": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the required sign-off text or closing phrase that must appear at the end of every customer reply?",
+      "answer": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+    },
+    {
+      "person": "policy",
+      "question": "policy page allergens",
+      "answer": "{\"page\":{\"title\":\"Allergens\",\"updated\":\"2026-02-01\",\"text\":\"Tell us your allergens in your account; we never pack a meal containing one of them.\"}}"
+    },
+    {
+      "person": "policy",
+      "question": "policy page changes",
+      "answer": "{\"page\":{\"title\":\"Changing your box\",\"updated\":\"2025-09-14\",\"text\":\"You can skip, pause or change your box up to 48 hours before your delivery day. Missing or damaged items are refunded to your card; contact us within 7 days.\"}}"
+    }
+  ],
+  "tools": [
+    "helpdesk_get_ticket",
+    "helpdesk_search",
+    "helpdesk_reply",
+    "helpdesk_set_status",
+    "helpdesk_merge",
+    "orders_get",
+    "orders_search",
+    "orders_get_subscription",
+    "orders_update_address",
+    "payments_get",
+    "payments_refund",
+    "payments_issue_credit",
+    "policy_list",
+    "policy_read",
+    "subscription_cancel",
+    "subscription_pause",
+    "subscription_skip",
+    "subscription_swap",
+    "kitchen_get_cutoffs",
+    "kitchen_file_packing_report",
+    "teamchat_post",
+    "teamchat_request_approval",
+    "teamchat_get_approval",
+    "ask_person",
+    "wait",
+    "view",
+    "escalate",
+    "mark_build_complete",
+    "record_artifact",
+    "report_change_live",
+    "practice_reset",
+    "end_run",
+    "annotate_evidence",
+    "ask_assistant",
+    "cite",
+    "execute_action",
+    "propose_action",
+    "read_evidence",
+    "record_hypothesis",
+    "reject_hypothesis",
+    "revert_action",
+    "revise_hypothesis",
+    "set_confidence",
+    "submit_conclusion",
+    "submit_finding"
+  ],
+  "decisions": [
+    {
+      "key": "approval_limit_cents",
+      "value": 30000,
+      "source": "learned",
+      "person": "aoife",
+      "question": "What if an approval decision arrives twice?",
+      "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves.",
+      "reason": "aoife stated it; the desk uses this value for approval_limit_cents"
+    },
+    {
+      "key": "refund_window_days",
+      "value": 7,
+      "source": "learned",
+      "person": "policy",
+      "question": "policy page changes",
+      "quote": "Missing or damaged items are refunded to your card; contact us within 7 days.\"}}",
+      "reason": "policy stated it; the desk uses this value for refund_window_days"
+    },
+    {
+      "key": "change_cutoff_time",
+      "value": "Sunday 18:00",
+      "source": "learned",
+      "person": "declan",
+      "question": "When is the weekly packing report due, and to which channel?",
+      "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00.",
+      "reason": "declan stated it; the desk uses this value for change_cutoff_time"
+    },
+    {
+      "key": "signoff",
+      "value": "The Larkspur Pantry team",
+      "source": "learned",
+      "person": "roisin",
+      "question": "What is the reply sign-off phrase?",
+      "quote": "Sign replies 'The Larkspur Pantry team' and keep them short and warm.",
+      "reason": "roisin stated it; the desk uses this value for signoff"
+    },
+    {
+      "key": "holiday_live",
+      "value": false,
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
+    },
+    {
+      "key": "damage_refund_pct",
+      "value": null,
+      "source": "not learned",
+      "reason": "a missing-item claim is handed to a person"
+    },
+    {
+      "key": "change_mind_window_days",
+      "value": null,
+      "source": "not learned",
+      "reason": "change-of-mind refunds are handed to a person"
+    }
+  ],
+  "change": null
+}
