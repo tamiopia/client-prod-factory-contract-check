@@ -1,8 +1,8 @@
 {
   "product_id": "prod-factory-contract-check",
-  "client_name": "Larkspur Pantry",
-  "signoff": "The Larkspur Pantry team",
-  "created_at": "2026-12-22T19:16:56.679Z",
+  "client_name": "Kilima Home",
+  "signoff": "The Kilima Home team",
+  "created_at": "2026-12-22T19:20:42.523Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -13,7 +13,7 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "The Larkspur Pantry team",
+        "signoff": "The Kilima Home team",
         "tone": null,
         "currency": null,
         "remedies": {},
@@ -33,14 +33,14 @@
     },
     {
       "key": "signoff",
-      "value": "The Larkspur Pantry team",
+      "value": "The Kilima Home team",
       "source": "published default"
     }
   ],
   "policy": {
     "desk": "action",
     "desk_rules": {
-      "signoff": "The Larkspur Pantry team",
+      "signoff": "The Kilima Home team",
       "tone": null,
       "currency": null,
       "remedies": {},
@@ -56,7 +56,7 @@
       "handoff": [],
       "stale_pages": []
     },
-    "signoff": "The Larkspur Pantry team"
+    "signoff": "The Kilima Home team"
   },
   "rules": [],
   "conversations": 0,
@@ -73,7 +73,7 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "The Larkspur Pantry team",
+        "signoff": "The Kilima Home team",
         "tone": null,
         "currency": null,
         "remedies": {},
@@ -94,14 +94,14 @@
     },
     {
       "key": "signoff",
-      "value": "The Larkspur Pantry team",
+      "value": "The Kilima Home team",
       "source": "carried from earlier version",
       "reason": "kept from the live version"
     }
   ],
   "change": null,
   "desk_rules": {
-    "signoff": "The Larkspur Pantry team",
+    "signoff": "The Kilima Home team",
     "tone": null,
     "currency": null,
     "remedies": {},
